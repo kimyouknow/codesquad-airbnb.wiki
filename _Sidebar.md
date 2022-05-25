@@ -27,7 +27,7 @@
 <summary>✏️ 데일리 스크럼 및 회고, 회의 내용</summary>
 
 - [Day1(20220523)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day1---협업전략,-보일러템플릿-세팅)
-- [Day2(20220524)]()
+- [Day2(20220524)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day2-%EB%AF%B8%EC%85%98-%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D,-%EC%84%A4%EA%B3%84-%EB%B0%A9%EB%B2%95)
 
 </details>
 
