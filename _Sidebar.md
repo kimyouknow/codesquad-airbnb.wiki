@@ -32,4 +32,5 @@
 - [Day3(20220525)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day3-api-설계,-모달-컴포넌트-npm-배포시도,-upstream-pr요청)
 - [Day4(20220526)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day4:-npm-배포,-pr반영,-마라톤)
 - [Day5(20220527)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day5:-2번째-pr요청,-주간회고)
+- [Day6(20220528)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day6:-네이밍,-브랜치-최신화)
 </details>
