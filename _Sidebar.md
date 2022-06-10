@@ -30,5 +30,5 @@
 - [Day1(20220523)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day1---협업전략,-보일러템플릿-세팅)
 - [Day2(20220524)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day2-%EB%AF%B8%EC%85%98-%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D,-%EC%84%A4%EA%B3%84-%EB%B0%A9%EB%B2%95)
 - [Day3(20220525)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day3-api-설계,-모달-컴포넌트-npm-배포시도,-upstream-pr요청)
-- [Day4(20220527)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day4:-2번째-pr요청,-주간회고)
+- [Day5(20220527)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day4:-2번째-pr요청,-주간회고)
 </details>
