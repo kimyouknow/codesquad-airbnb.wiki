@@ -33,4 +33,14 @@
 - [Day4(20220526)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day4:-npm-배포,-pr반영,-마라톤)
 - [Day5(20220527)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day5:-2번째-pr요청,-주간회고)
 - [Day6(20220528)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day6:-네이밍,-브랜치-최신화)
+- [Day7(20220531)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day7:-리뷰-반영,-캘린더-및-차트-구현)
+- [Day8(20220601)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day8:-함수-나누기-및-네이밍)
+- [Day9(20220602)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day9:-다른-사람이-이해할-수-있는-코드,-문제-해결-과정-어필하기)
+- [Day10(20220603)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day10:-2주차-주간회고-및-정기회의)
+- [Day11(20220607)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day11:-3주차-스프린트회의,-할-일-정리)
+- [Day12(20220608)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day12:-데이트피커,-모달,-문서화)
+- [Day13(20220609)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day13:-문서작업,-범용성)
+- [Day14(20220610)](https://github.com/kimyouknow/codesquad-airbnb/wiki/Day14:-프로젝트-마무리-회고)
+
 </details>
+
