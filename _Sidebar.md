@@ -26,7 +26,7 @@
 <details>
 <summary> 🤔 협업-과정 </summary>
 
-- [협업-과정(마라톤,-리뷰)](https://github.com/kimyouknow/codesquad-airbnb/wiki/협업-과정(마라톤,-리뷰))
+- [협업-과정(마라톤,리뷰)](https://github.com/kimyouknow/codesquad-airbnb/wiki/협업-과정(마라톤,-리뷰))
 - [효과적인 네이밍 참고자료](https://github.com/kimyouknow/codesquad-airbnb/wiki/효과적인-네이밍)
 
 </details>
