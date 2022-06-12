@@ -31,6 +31,14 @@
 
 </details>
 
+
+<details>
+<summary> 🤔 기술적인 고민 </summary>
+
+- [재사용성 및 유연한 컴포넌트](https://github.com/kimyouknow/codesquad-airbnb/wiki/재사용성-기준-및-유연한-컴포넌트)
+
+</details>
+
 <details>
 <summary>✏️ 데일리 스크럼 및 회고, 회의 내용</summary>
 
